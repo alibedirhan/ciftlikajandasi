@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>Gizlilik Politikası — Çiftlik Ajandası</title>
-  <meta name="description" content="Çiftlik Ajandası gizlilik politikası: cihazda saklanan kayıtlar, kullanıcı kontrollü yedekleme, Google Drive, Google Play satın alma, Firebase teknik tanılama ve isteğe bağlı anonim CAL veri paylaşımı, günlük anonim çiftlik özeti ve hava durumu servisi açıklamaları."/>
+  <meta name="description" content="Çiftlik Ajandası gizlilik politikası: cihazda saklanan kayıtlar, kullanıcı kontrollü yedekleme, Google Drive, Google Play satın alma, Firebase teknik tanılama ve isteğe bağlı anonim CAL veri paylaşımı, günlük anonim çiftlik özeti, yaklaşık (2 km) çiftlik konumu ve hava durumu servisi açıklamaları."/>
   <link rel="canonical" href="https://alibedirhan.github.io/ciftlikajandasi/privacy.html"/>
   <meta name="theme-color" content="#0f5b2b"/>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png"/>
@@ -32,7 +32,7 @@
 
 <main class="articleWrap">
   <article class="article">
-    <div class="badgeRow"><span class="badge">Son güncelleme: 23 Kasım 2026</span><span class="badge">Uygulama: Çiftlik Ajandası</span></div>
+    <div class="badgeRow"><span class="badge">Son güncelleme: 3 Aralık 2026</span><span class="badge">Uygulama: Çiftlik Ajandası</span></div>
     <h1>Gizlilik Politikası</h1>
     <p class="articleLead">Bu sayfa Çiftlik Ajandası Android uygulamasında hangi verilerin cihazda tutulduğunu, hangi işlemlerde Google servislerinin devreye girdiğini, teknik tanılama verilerinin ne amaçla kullanılabileceğini ve isteğe bağlı anonim CAL veri paylaşımının nasıl çalıştığını açıklar.</p>
 
@@ -84,9 +84,21 @@
     </ul>
     <p>Bu özet <strong>varsayılan olarak açıktır</strong>; uygulama içinde <strong>Ayarlar &gt; Gizlilik &amp; İzinler &gt; Anonim çiftlik özeti</strong> anahtarından istediğiniz an kapatabilirsiniz. Kapattığınızda özet gönderilmez; kapatmak hiçbir özelliği kısıtlamaz.</p>
     <p>Ayrıca hayvan aktif listeden çıktığında yalnız <strong>nedeni</strong> (silme, satış, ölüm) ve <strong>türü</strong>; ücretsiz hayvan sınırına ulaşıldığında <strong>sayı ve sınır</strong>; ödeme ekranında vazgeçerseniz verdiğiniz <strong>isteğe bağlı cevap</strong> teknik ölçüm olarak gönderilir.</p>
-    <p><strong>Gönderilmeyenler:</strong> küpe numarası, hayvan adı, not, tek tek kayıt tarihleri, telefonun konumu (koordinat). Örnek (tanıtım) hayvanlar hiçbir sayıya katılmaz.</p>
+    <p><strong>Gönderilmeyenler:</strong> küpe numarası, hayvan adı, not, tek tek kayıt tarihleri, telefonun konumu (koordinat; çiftliğin yaklaşık yeri ayrıca aşağıdaki "Çiftlik konumu" bölümünde açıklanır). Örnek (tanıtım) hayvanlar hiçbir sayıya katılmaz.</p>
     <h3 id="hava">Hava durumu ve sıcak stresi uyarısı</h3>
-    <p>İşletme bilgilerinde il seçerseniz uygulama, hava tahminini almak için o ilin merkez koordinatını (ya da "Konumumu bul" kullandıysanız çiftliğinizin yaklaşık 1 km'ye yuvarlanmış noktasını) ücretsiz hava servisi <strong>Open-Meteo</strong>'ya (open-meteo.com) gönderir. İstekte kimliğinizi belirten başka bir bilgi yoktur. Tahmin, CAL'ın hava yorumları ve ineklerde sıcak stresi uyarısı için kullanılır. Uyarıyı Ayarlar &gt; Bildirimler &gt; "Sıcak stresi uyarısı"ndan kapatabilirsiniz.</p>
+    <p>İşletme bilgilerinde il seçerseniz uygulama, hava tahminini almak için o ilin merkez koordinatını (ya da "Konumumu bul" kullandıysanız çiftliğinizin yaklaşık 1 km'ye yuvarlanmış noktasını; Çiftlik konumunu açtıysanız ve çiftliğiniz bulunduysa, il seçmemiş olsanız da çiftlik bölgesinin yaklaşık 2 km'lik merkez noktasını) ücretsiz hava servisi <strong>Open-Meteo</strong>'ya (open-meteo.com) gönderir. İstekte kimliğinizi belirten başka bir bilgi yoktur. Tahmin, CAL'ın hava yorumları ve ineklerde sıcak stresi uyarısı için kullanılır. Uyarıyı Ayarlar &gt; Bildirimler &gt; "Sıcak stresi uyarısı"ndan kapatabilirsiniz.</p>
+
+    <h3 id="ciftlik-konumu">Çiftlik konumu (yaklaşık 2 km)</h3>
+    <p>Hava uyarılarını (sıcak stresi, don) çiftliğinizin bölgesine göre verebilmek; ayrıca hangi bölgede hangi hayvanların tutulduğunu ve uygulamanın bölgelere göre nasıl kullanıldığını anlamak, CAL'ı ve uyarıları buna göre geliştirmek için çiftliğinizin <strong>yaklaşık yeri</strong> kullanılır. Kurulumun sonunda bunun için bir açıklama ve <strong>Konumu aç</strong> düğmesi gösterilir; uygulamayı bu özellik gelmeden önce kurduysanız aynı açıklama güncellemeden sonra ana sayfada bir kez gösterilir. Paylaşım yalnız bu düğmeye basarsanız ya da Ayarlar'dan kendiniz açarsanız başlar; düğmeye basmadan ekranı kapatırsanız kapalı kalır ve size tekrar sorulmaz. CAL da hava durumu sorularında, konum kapalıysa nereden açılacağını hatırlatabilir. Konum iznini vermezseniz konum hiç okunmaz ve uygulamanın hiçbir özelliği kısıtlanmaz.</p>
+    <ul>
+      <li><strong>Ne zaman okunur:</strong> Yalnız uygulamada hayvan, aşı, doğum, süt, gebelik, kızgınlık, yem, sağlık veya tartı kaydı kaydettiğiniz anda ve <strong>günde en fazla bir kez</strong>. Uygulama kapalıyken veya arka planda konum okunmaz.</li>
+      <li><strong>Telefonda ne olur:</strong> Okunan konum hemen yaklaşık 2 km × 2 km'lik bir kareye indirilir ve o güne işaret konur. Aynı kare 3 farklı günde tekrar ederse orası çiftlik kabul edilir. Gün işaretleri ve tarihler telefondan çıkmaz.</li>
+      <li><strong>Bize ne gelir:</strong> Yalnız çiftlik karesinin numarası (yaklaşık 2 km hassasiyetinde), kaç farklı günde bulunduğu, uygulama sürümü ve rastgele kurulum kodu. Çiftlik bulunduktan sonra ayda bir kontrol edilir; kayıt yalnız çiftlik başka bir kareye taşınırsa güncellenir. Tam koordinat veya adres gönderilmez.</li>
+      <li><strong>İşletme bilgileriyle ilişkisi:</strong> Çiftlik karesinin hangi il ve ilçede olduğu, telefonun konum-adı servisine (Android) karenin merkez noktası sorularak bulunur ve telefonda saklanır. İşletme Bilgileri'nde il/ilçe <strong>boşsa</strong> buradan doldurulur (yalnız ilçe boşsa ilçe tamamlanır). Siz il/ilçe yazdıysanız <strong>değiştirilmez</strong>: kare aynı ilçedeyse hava tahmini karenin noktasından alınır; farklıysa hava yazdığınız yere göre verilir ve CAL farkı bir kez söyler, değiştirip değiştirmemek size kalır.</li>
+      <li><strong>Nerede saklanır, kim görür:</strong> Google Firebase Firestore altyapısında, telefonunuzun yalnız kendi kaydını yazıp silebildiği bir alanda. Diğer kullanıcılar ve uygulamalar okuyamaz; yalnız geliştirici analiz için okur. Konum Firebase Analytics olaylarına eklenmez; analizde bu bölümdeki teknik ölçümlerle rastgele kurulum kodu üzerinden birleştirilir. Üçüncü taraflara satılmaz, paylaşılmaz, reklam için kullanılmaz.</li>
+      <li><strong>Açma ve kapatma:</strong> <strong>Ayarlar &gt; Gizlilik &amp; İzinler &gt; Çiftlik konumu</strong> anahtarından açabilir ya da kapatabilirsiniz. Kapattığınızda telefondaki işaretler ve bizdeki çiftlik konumu kaydı silinir (internet yoksa ilk bağlantıda). Telefonun ayarlarından konum iznini kaldırmanız da okumayı durdurur.</li>
+    </ul>
+    <p><strong>KVKK:</strong> Bu bölüm aydınlatma metni niteliğindedir; veri sorumlusu İletişim bölümündeki geliştiricidir. Açıklamayı görüp <strong>Konumu aç</strong> düğmesine basmanız ya da Ayarlar'daki anahtarı açmanız, çiftlik konumunun bu amaçla işlenmesine ve sunucuları yurt dışında bulunabilen Google altyapısına aktarılmasına (KVKK m.5/1 ve m.9) açık rıza anlamına gelir. Rızanızı yukarıdaki anahtarı kapatarak her an geri çekebilirsiniz. Veri, analiz amacı sürdüğü sürece saklanır ve amaç ortadan kalkınca silinir.</p>
 
     <h3 id="geri-bildirim">İsteğe bağlı kullanıcı geri bildirimi ve iletişim</h3>
     <p>Ana sayfadaki davetten veya Ayarlar &gt; Geri bildirim gönder yolundan uygulama hakkındaki görüşünüzü paylaşabilirsiniz. Bu özellik ücretsizdir ve kullanmak zorunlu değildir. Daveti kapatabilirsiniz; kapatmak uygulamanın işlevlerini etkilemez. Yeni kurulumlarda bildirim izni açıksa, kullanım için zaman tanındıktan sonra bir kez geri bildirim hatırlatması planlanabilir. Daveti kapatmanız veya yanıtı göndermeniz bekleyen hatırlatmayı iptal eder.</p>
@@ -133,8 +145,8 @@
           <tr><td>Kamera</td><td>Fotoğraf veya küpe okuma gibi kullanıcı başlatmalı işlemler.</td></tr>
           <tr><td>Bildirim ve alarm</td><td>Aşı, doğum, gebelik ve ajanda hatırlatmalarının zamanında çalışması.</td></tr>
           <tr><td>Mikrofon</td><td>İsteğe bağlı sesli asistan özelliği; ses cihazda işlenir, kaydedilip gönderilmez.</td></tr>
-          <tr><td>Yaklaşık konum (isteğe bağlı)</td><td>Yalnız İşletme Bilgileri'nde "Konumumu bul" düğmesine bastığınızda istenir. Telefon konumunuzdan il ve ilçeyi bulur; konumun kendisi <strong>yalnız bu telefonda</strong> saklanır ve bize gönderilmez (hava servisine giden yuvarlanmış nokta için 6. bölüme bakın). İzni vermezseniz il ve ilçeyi listeden seçebilirsiniz.</td></tr>
-          <tr><td>İnternet</td><td>Google Drive yedekleme, Google Play abonelik kontrolü, Firebase teknik servisleri, isteğe bağlı CAL veri paylaşımı ve hava tahmini (Open-Meteo).</td></tr>
+          <tr><td>Yaklaşık konum (isteğe bağlı)</td><td>"Konumu aç" düğmesine bastığınızda (kurulumun sonunda ya da eski kurulumlarda güncellemeden sonra bir kez) veya Ayarlar'da Çiftlik konumunu açtığınızda istenir. İki işe yarar: (1) kayıt kaydettiğiniz anda, günde en fazla bir kez okunup çiftliğin yaklaşık 2 km'lik yerini bulmak (6. bölüm, "Çiftlik konumu"); (2) İşletme Bilgileri'nde "Konumumu bul" düğmesine bastığınızda il ve ilçeyi bulmak; bu düğmenin bulduğu nokta <strong>yalnız bu telefonda</strong> saklanır (hava servisine giden yuvarlanmış nokta için 6. bölüme bakın). Arka planda konum kullanılmaz. İzni vermezseniz bütün özellikler çalışır; il ve ilçeyi listeden seçebilirsiniz.</td></tr>
+          <tr><td>İnternet</td><td>Google Drive yedekleme, Google Play abonelik kontrolü, Firebase teknik servisleri, isteğe bağlı CAL veri paylaşımı, çiftlik konumu ve hava tahmini (Open-Meteo).</td></tr>
           <tr><td>Dosya seçici / depolama erişimi</td><td>Kullanıcının yedek dosyası seçmesi, kaydetmesi veya geri yüklemesi.</td></tr>
           <tr><td>Ön plan veri eşitleme servisi</td><td>Uzun süren yedekleme ve geri yükleme işlemlerinin daha güvenilir tamamlanması.</td></tr>
         </tbody>
@@ -143,7 +155,7 @@
 
     <h2 id="silme">10. Veri saklama ve silme</h2>
     <p>Uygulama içindeki kayıtlar kullanıcı tarafından silinebilir. Uygulama kaldırılırsa cihazdaki uygulama veri alanı silinebilir. Dışa aktarılmış veya telefonda/Drive'da saklanmış yedek dosyaları, saklandıkları konumda kullanıcı sorumluluğunda kalır.</p>
-    <p>Google Drive yedekleri kullanıcı tarafından Drive üzerinden yönetilebilir. Firebase teknik tanılama verilerinin saklama ve silme süreçleri Google/Firebase veri işleme politikalarına bağlı olabilir. İsteğe bağlı CAL veri paylaşımının silme süreci Bölüm 7'de açıklanmıştır.</p>
+    <p>Google Drive yedekleri kullanıcı tarafından Drive üzerinden yönetilebilir. Firebase teknik tanılama verilerinin saklama ve silme süreçleri Google/Firebase veri işleme politikalarına bağlı olabilir. İsteğe bağlı CAL veri paylaşımının silme süreci Bölüm 7'de, çiftlik konumunun silinmesi 6. bölümdeki "Çiftlik konumu" kısmında açıklanmıştır.</p>
 
     <h2>11. Çocukların gizliliği</h2>
     <p>Çiftlik Ajandası genel olarak çiftlik ve işletme kayıtları için tasarlanmıştır. Çocuklara yönelik özel bir hizmet olarak tasarlanmamıştır.</p>
